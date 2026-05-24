@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FFD4A017</color>
+    <color name="primary_variant">#FFB8860B</color>
+    <color name="on_primary">#FF1A1A1A</color>
+    <color name="secondary">#FF4E7A51</color>
+    <color name="secondary_variant">#FF3D6340</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    <color name="background">#FF121212</color>
+    <color name="surface">#FF1E1E1E</color>
+    <color name="surface_variant">#FF2D2D2D</color>
+    <color name="on_background">#FFFFFFFF</color>
+    <color name="on_surface">#FFFFFFFF</color>
+    <color name="error">#FFCF6679</color>
+    <color name="on_error">#FF1A1A1A</color>
+    <color name="gold_accent">#FFFFD700</color>
+    <color name="era_ancient">#FF8B4513</color>
+    <color name="era_classical">#FF4169E1</color>
+    <color name="era_medieval">#FF708090</color>
+    <color name="era_renaissance">#FF8B008B</color>
+    <color name="era_industrial">#FF696969</color>
+    <color name="era_modern">#FF228B22</color>
+    <color name="era_future">#FF00CED1</color>
+</resources>

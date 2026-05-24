@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Civ Clicker</string>
+    <string name="click_to_gather">Tap to Gather Resources</string>
+    <string name="buildings_tab">Buildings</string>
+    <string name="upgrades_tab">Upgrades</string>
+    <string name="prestige_tab">Prestige</string>
+    <string name="population_label">Population</string>
+    <string name="gold_label">Gold</string>
+    <string name="food_label">Food</string>
+    <string name="production_label">Production</string>
+    <string name="per_second_label">per second</string>
+    <string name="buy_button">Buy</string>
+    <string name="cost_label">Cost</string>
+    <string name="level_label">Level</string>
+    <string name="prestige_reset">Prestige Reset</string>
+    <string name="prestige_confirm">Reset progress for permanent bonuses?</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="era_label">Era</string>
+    <string name="offline_progress_title">Welcome Back!</string>
+    <string name="offline_progress_message">While you were away, your civilization earned:</string>
+    <string name="notification_channel_name">Offline Progress</string>
+    <string name="notification_channel_description">Notifications about resources earned while away</string>
+</resources>
